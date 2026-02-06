@@ -1,0 +1,152 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', 'Poppins', sans-serif;
+}
+
+/* ===== Body Background ===== */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Main Container ===== */
+.section {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+  transition: 0.3s ease-in-out;
+}
+
+.section:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Header ===== */
+.header h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+/* ===== Search Box ===== */
+.search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search input {
+  flex: 1;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s ease;
+}
+
+.search input:focus {
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+/* ===== Button ===== */
+.search button {
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #ffffff;
+  color: #2a5298;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.search button:hover {
+  background: #f0f0f0;
+  transform: scale(1.05);
+}
+
+.search button:active {
+  transform: scale(0.98);
+}
+
+/* ===== Error Message ===== */
+.error {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(255, 0, 0, 0.15);
+  color: #ffdddd;
+  font-size: 14px;
+  text-align: center;
+}
+
+/* ===== Weather Info ===== */
+.weather-info {
+  margin-top: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.15);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.weather-info h2 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.weather-info p {
+  font-size: 15px;
+  margin: 6px 0;
+  letter-spacing: 0.5px;
+}
+
+/* ===== Footer ===== */
+.footer {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+  .section {
+    padding: 25px;
+  }
+
+  .search {
+    flex-direction: column;
+  }
+
+  .search button {
+    width: 100%;
+  }
+}
